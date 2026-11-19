@@ -1,3 +1,5 @@
+
+
 # Multimedial
 
 ## Taller Multimedial de Grado
@@ -586,3 +588,39 @@ a:hover {
 </body>
 </html>
 ```
+
+## Unidad 2
+
+#### 1: Intro a [TouchDesigner](https://derivative.ca).
+
+**Objetivos:**
+- Entender qué es TouchDesigner y sus aplicaciones
+- Conocer la interfaz y navegación básica
+- Crear el primer proyecto.
+
+**Contenidos:**
+- ¿Qué es TouchDesigner? Historia y usos profesionales:
+> Es un lenguaje de programación visual basado en nodos para contenido multimedia interactivo en tiempo real . Desarrollado por la empresa  ["Derivative"](https://derivative.ca) de Toronto, es utilizado frecuentemente por artistas, programadores, codificadores creativos, diseñadores de software y artistas para crear performances, instalaciones y obras multimedia fijas. [1](https://en.wikipedia.org/wiki/TouchDesigner)
+
+- Instalación y configuración inicial.
+- Tour por la interfaz: Network Editor, Palette, Parameters.
+- Conceptos: Operators (OPs), familias de operadores.
+- Navegación: zoom, pan, conexiones
+- Proyecto práctico.
+
+### 2. Canasta de ejercicios
+
+## Mapping [Link](https://drive.google.com/drive/folders/16a8KlQS75zmYEIE1nPf0fHipHSddv7WK?usp=sharing)
+
+<img src="https://media.giphy.com/media/NdiDZwk0t3vByQwOsO/giphy.gif"
+     style="width:auto; height:auto; display:block;">
+
+## Lsystem  [Link](https://drive.google.com/drive/folders/1YGt_1qy9qjdrEDboFW-Uyz4V99ia-i7S?usp=sharing)
+
+<img src="https://media.giphy.com/media/B4o6Quy2YUyxysiUdR/giphy.gif"
+     style="width:auto; height:auto; display:block;">
+
+## Comfy IA  [Link](https://drive.google.com/drive/folders/1t_eLNJ0qG-zX5uDxvnIKHTX-Ps8a27ZC?usp=sharing)
+
+<img src="img/comfypromt.png"
+     style="width:auto; height:auto; display:block;">
