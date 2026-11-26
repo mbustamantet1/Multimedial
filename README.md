@@ -1,8 +1,8 @@
-
-
 # Multimedial
 
 ## Taller Multimedial de Grado
+
+![GIF](https://raw.githubusercontent.com/mbustamantet1/Multimedial/main/img/gif.gif)
 
 Ejercicio 1, semana 1 
 
